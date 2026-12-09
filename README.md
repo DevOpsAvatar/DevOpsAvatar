@@ -10,6 +10,7 @@
 
 | Project | What it shows | Tools |
 | --- | --- | --- |
+| [AI chatbot platform on AWS: build, secure, break and fix](https://github.com/DevOpsAvatar/chatbot-ai-project) | **Featured.** Built a production-style platform for an AI chatbot with Terraform: a VPC with public, private and data subnets, EKS, CloudFront and WAF in front of an ALB, Multi-AZ PostgreSQL and a Valkey cache. A GitHub Actions pipeline scans, tests, signs and promotes one image through dev, staging and prod with ArgoCD GitOps. I then ran five break/fix drills and wrote up each one, including where the evidence did not prove my claim. | Terraform, AWS (EKS, VPC, RDS, CloudFront, WAF, Secrets Manager), Kubernetes, ArgoCD, GitHub Actions, Trivy, Gitleaks, cosign, Prometheus, Grafana, k6 |
 | [VPC with public and private subnets using Terraform](https://github.com/DevOpsAvatar/cloud-architecture-projects-AWS-Azure-GCP/tree/main/vpc-with-public-and-private-subnets) | Defined a VPC with an internet gateway, public and private subnets, route tables, network ACLs and a security group in Terraform, applied it, then destroyed all 11 resources with one command. | Terraform, HCL, AWS VPC, AWS CLI |
 | [Deploy a backend with Kubernetes](https://github.com/DevOpsAvatar/cloud-architecture-projects-AWS-Azure-GCP/tree/main/deploy-backend-with-kubernetes) | Applied Deployment and Service manifests with `kubectl` to run a Flask backend on EKS, then verified in the EKS console that the pods pulled the image from ECR and started cleanly. | Kubernetes, kubectl, Amazon EKS, ECR, Docker, IAM |
 | [Create Kubernetes manifests](https://github.com/DevOpsAvatar/cloud-architecture-projects-AWS-Azure-GCP/tree/main/create-kubernetes-manifests) | Wrote Deployment and Service manifests that run a Flask backend from Amazon ECR on EKS and route traffic to its pods with a NodePort Service. | Kubernetes, YAML manifests, Amazon EKS, ECR, Docker |
@@ -25,12 +26,15 @@ More are on the way. I add each one as soon as I finish it.
 
 | Area | What I work with |
 | --- | --- |
-| Cloud | AWS (EC2, S3, VPC, EKS, IAM, CloudFormation), Azure and GCP basics |
-| Containers and orchestration | Kubernetes, Docker, kind, kubectl, eksctl, Kubebuilder |
-| Scripting | Bash |
-| CI/CD | Jenkins, GitHub Actions |
-| Infrastructure as code | CloudFormation, Terraform |
-| Where I'm heading | DevSecOps, observability, MLOps pipelines |
+| Cloud | AWS (EC2, S3, VPC, EKS, ECR, RDS, ElastiCache, IAM, Secrets Manager, CloudFront, WAF, ALB, SNS, EventBridge, CloudWatch, Budgets, CloudFormation), Azure and GCP basics |
+| Containers and orchestration | Kubernetes (Kustomize, HPA, PodDisruptionBudgets, NetworkPolicies, RBAC, Pod Security), Docker, kind, kubectl, eksctl, Kubebuilder |
+| Scripting | Bash, Python |
+| CI/CD and GitOps | GitHub Actions (OIDC to AWS, environment approvals), ArgoCD, External Secrets, Dependabot, Jenkins (learning) |
+| Infrastructure as code | Terraform (modules, S3 remote state with locking), CloudFormation |
+| DevSecOps | Gitleaks, Trivy, pip-audit, SBOM (CycloneDX), cosign image signing, AWS WAF, EKS audit-log alarms, least-privilege IAM, SonarQube and OWASP ZAP (wired in, still learning) |
+| Observability and reliability | Prometheus, Grafana, Alertmanager, Slack and email alerts, k6 load testing, failure drills (node loss, RDS failover, OOMKilled pods) |
+| Application and data | Python, FastAPI, PostgreSQL, Valkey (Redis-compatible) |
+| Where I'm heading | Health-gated rollouts, service mesh, MLOps pipelines |
 
 ---
 
@@ -46,6 +50,7 @@ More are on the way. I add each one as soon as I finish it.
 
 ## 🎯 What I'm working on now
 
+- Finishing the write-ups for my **AI chatbot platform on AWS** (voiceover walkthrough next)
 - Learning **Jenkins** and CI/CD pipelines
 - Going deeper into **Kubernetes**, including operators and admission webhooks
 - Going deeper with **Terraform**: modules and remote state with an S3 backend
