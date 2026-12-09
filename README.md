@@ -51,7 +51,7 @@ More are on the way. I add each one as soon as I finish it.
 ## 🎯 What I'm working on now
 
 - Finishing the write-ups for my **AI chatbot platform on AWS** (voiceover walkthrough next)
-- Learning **Jenkins** and CI/CD pipelines
+- Learning **GitHub Actions** CI/CD pipelines and **GitOps**
 - Going deeper into **Kubernetes**, including operators and admission webhooks
 - Going deeper with **Terraform**: modules and remote state with an S3 backend
 - Building a Linux and Bash scripting foundation
